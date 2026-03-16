@@ -1,0 +1,15 @@
+{
+  "telemetry": [
+    { "id": "1", "rpm": 220, "temp": 23.1, "timestamp": "2026-03-15T10:00:00Z", "status": "in_spec" },
+    { "id": "2", "rpm": 235, "temp": 24.0, "timestamp": "2026-03-15T10:00:02Z", "status": "in_spec" },
+    { "id": "3", "rpm": 310, "temp": 23.8, "timestamp": "2026-03-15T10:00:04Z", "status": "out_of_spec" },
+    { "id": "4", "rpm": 198, "temp": 22.5, "timestamp": "2026-03-15T10:00:06Z", "status": "in_spec" },
+    { "id": "5", "rpm": 225, "temp": 29.5, "timestamp": "2026-03-15T10:00:08Z", "status": "out_of_spec" },
+    { "id": "6", "rpm": 240, "temp": 23.3, "timestamp": "2026-03-15T10:00:10Z", "status": "in_spec" },
+    { "id": "7", "rpm": 215, "temp": 21.9, "timestamp": "2026-03-15T10:00:12Z", "status": "in_spec" },
+    { "id": "8", "rpm": 260, "temp": 24.7, "timestamp": "2026-03-15T10:00:14Z", "status": "in_spec" },
+    { "id": "9", "rpm": 88,  "temp": 23.1, "timestamp": "2026-03-15T10:00:16Z", "status": "out_of_spec" },
+    { "id": "10", "rpm": 230, "temp": 22.8, "timestamp": "2026-03-15T10:00:18Z", "status": "in_spec" }
+  ],
+  "deviations": []
+}
